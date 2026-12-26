@@ -9,7 +9,7 @@ rival.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![SelfishGenes — posición inicial](docs/screenshot.png)
+![SelfishGenes — posición inicial](docs/screenshot.es.png)
 
 ## Juega en local en tres pasos
 

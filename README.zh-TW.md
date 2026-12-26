@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![SelfishGenes——初始局面](docs/screenshot.png)
+![SelfishGenes——初始局面](docs/screenshot.zh-TW.png)
 
 ## 三步在本地開始遊戲
 

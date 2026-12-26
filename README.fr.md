@@ -8,7 +8,7 @@ et gardez votre colonie en vie pendant que le pool génétique adverse disparaî
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![SelfishGenes — position initiale](docs/screenshot.png)
+![SelfishGenes — position initiale](docs/screenshot.fr.png)
 
 ## Jouer localement en trois étapes
 

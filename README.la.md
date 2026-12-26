@@ -8,7 +8,7 @@ coloniam tuam vivam serva dum lacus genorum adversarii evanescit.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![SelfishGenes — positio initialis](docs/screenshot.png)
+![SelfishGenes — positio initialis](docs/screenshot.la.png)
 
 ## Tribus gradibus lude in computatro tuo
 
