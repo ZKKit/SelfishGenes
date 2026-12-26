@@ -1,5 +1,7 @@
 # SelfishGenes
 
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Français](README.fr.md) · [Español](README.es.md) · [Latina](README.la.md)
+
 **A two-player game of cellular survival on a 15 × 15 board.**
 Move your cells, let Conway's Game of Life reshape the board, and try to keep
 your colony alive while the other gene pool disappears.
