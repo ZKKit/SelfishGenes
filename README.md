@@ -3,8 +3,8 @@
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Français](README.fr.md) · [Español](README.es.md) · [Latina](README.la.md)
 
 I am a human. This game was designed 100% by me (a human!),
-with the aid of the ruleset from Conway’s Game of Life,
-and I asked an open-source LLM to help with the code. I had been thinking about
+with the aid of the ruleset from Conway’s Game of Life, and I asked an
+open-source LLM to help with the code and translation. I had been thinking about
 how to make a three-player game with only two players (how interesting!),
 and I did not want a nothing-special game that feels like
 just another reskinned version of Chess/Go. That is how SelfishGenes came to be.
