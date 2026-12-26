@@ -2,6 +2,16 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Français](README.fr.md) · [Español](README.es.md) · [Latina](README.la.md)
 
+I am a human. This game was designed 100% by me (a human!),
+with the aid of the ruleset from Conway’s Game of Life,
+and I asked an open-source LLM to help with the code. I had been thinking about
+how to make a three-player game with only two players (how interesting!),
+and I did not want a nothing-special game that feels like
+just another reskinned version of Chess/Go. That is how SelfishGenes came to be.
+This is a two-player game of cellular survival on a 15 × 15 board.
+I hope you enjoy it! For a human, defeating a 4-ply-depth agent (Sage) already
+puts you among the top minds!
+
 **A two-player game of cellular survival on a 15 × 15 board.**
 Move your cells, let Conway's Game of Life reshape the board, and try to keep
 your colony alive while the other gene pool disappears.
