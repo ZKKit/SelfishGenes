@@ -1,0 +1,12 @@
+# Python 3.13 virtual environment used for the SelfishGenes AlphaZero stack.
+# PyTorch CPU wheels are available from the official CPU index:
+#   python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0
+# Then install the remaining packages from PyPI:
+torch==2.16.0
+numpy==2.5.5
+pytest==9.2.0
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.32.0
+tqdm==4.70.2
+Pillow==13.0.0

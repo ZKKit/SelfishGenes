@@ -1,0 +1,51 @@
+{
+  "name": "selfishgenes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "description": "SelfishGenes — a 15×15, two-player turn-based game built on Conway's Game of Life.",
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "conway",
+    "game-of-life",
+    "react",
+    "typescript",
+    "webassembly",
+    "onnx",
+    "ai"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "arena": "node scripts/prepare_arena.mjs && rolldown scripts/arena.ts --format esm --platform node --file .arena/arena.mjs --external onnxruntime-web/wasm && node .arena/arena.mjs",
+    "parity:fixtures": "node scripts/prepare_arena.mjs && rolldown scripts/generate_parity_fixtures.ts --format esm --platform node --file .arena/parity.mjs --external onnxruntime-web/wasm && node .arena/parity.mjs",
+    "parity:baselines": "node scripts/prepare_arena.mjs && rolldown scripts/generate_baseline_fixtures.ts --format esm --platform node --file .arena/baselines.mjs --external onnxruntime-web/wasm && node .arena/baselines.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "rolldown": "^1.5.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

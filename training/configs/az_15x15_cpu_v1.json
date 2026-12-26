@@ -1,0 +1,50 @@
+{
+  "run_name": "az_15x15_cpu_v1",
+  "run_dir": "training/runs/az_15x15_cpu_v1",
+  "seed": 20261222,
+  "threads": 12,
+  "model": {
+    "input_channels": 4,
+    "channels": 64,
+    "blocks": 4,
+    "groups": 8,
+    "value_hidden": 64,
+    "policy_channels": 8
+  },
+  "selfplay": {
+    "games_per_iteration": 64,
+    "workers": 16,
+    "simulations": 128,
+    "c_puct": 2.0,
+    "dirichlet_alpha": 0.3,
+    "dirichlet_epsilon": 0.25,
+    "temperature_moves": 24,
+    "opening_temperature": 1.0,
+    "late_temperature": 0.2
+  },
+  "training": {
+    "iterations": 120,
+    "batch_size": 128,
+    "steps_per_iteration": 160,
+    "learning_rate": 0.001,
+    "min_learning_rate": 0.0001,
+    "lr_schedule": "cosine",
+    "weight_decay": 0.0001,
+    "value_loss_weight": 1.0,
+    "policy_loss_weight": 1.0,
+    "grad_clip": 2.0,
+    "replay_capacity_games": 320,
+    "min_buffer_examples": 256,
+    "augment_symmetries": true,
+    "save_buffer": true
+  },
+  "evaluation": {
+    "enabled": true,
+    "every": 4,
+    "simulations": 64,
+    "c_puct": 2.0,
+    "games_per_opponent_per_colour": 4,
+    "opponents": ["oracle"],
+    "seed": 424242
+  }
+}

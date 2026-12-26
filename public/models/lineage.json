@@ -1,0 +1,85 @@
+{
+  "format": "selfishgenes-model-v1",
+  "id": "lineage",
+  "name": "Lineage",
+  "modelFile": "lineage.onnx",
+  "checkpoint": "training/runs/az_15x15_cpu_v1/snapshots/iter120/latest.pt",
+  "trainingIteration": 120,
+  "modelConfig": {
+    "input_channels": 4,
+    "channels": 64,
+    "blocks": 4,
+    "groups": 8,
+    "value_hidden": 64,
+    "policy_channels": 8
+  },
+  "search": {
+    "simulations": 48,
+    "cPuct": 2.0,
+    "temperature": 0.0
+  },
+  "encoding": {
+    "inputShape": [
+      1,
+      4,
+      15,
+      15
+    ],
+    "inputChannels": [
+      "own_cells",
+      "opponent_cells",
+      "cancer_cells",
+      "round/511"
+    ],
+    "perspective": "side_to_move",
+    "actionLayout": "from_square * 8 + direction_index",
+    "directions": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "actionCount": 1800,
+    "policyOutput": "policy_logits",
+    "valueOutput": "value",
+    "valuePerspective": "side_to_move"
+  },
+  "training": {
+    "bestEvalScore": 0.0,
+    "bestIteration": 48
+  },
+  "verification": {
+    "onnxruntime": "1.32.0",
+    "samplesChecked": 16,
+    "maxLogitError": 4.00543212890625e-05,
+    "maxValueError": 2.980232238769531e-07
+  }
+}

@@ -1,0 +1,41 @@
+# Dependencies and build output
+node_modules/
+.venv/
+venv/
+dist/
+
+# Local tools and generated files
+.arena/
+.tmp/
+.dev-server/
+.npm-cache/
+.pnpm-store/
+torchinductor_*/
+
+# Tests and caches
+.pytest_cache/
+__pycache__/
+*.pyc
+test-results/
+playwright-report/
+training/.pytest-tmp/
+training/tests/.test-output/
+training/tests/.baseline_parity.mjs
+training/runs/
+.ipynb_checkpoints/
+
+# Personal environment files and operating-system clutter
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local GitHub packaging helpers (not part of the repository contents)
+/SelfishGenes-GitHub/
+/SelfishGenes-GitHub.zip
+/GITHUB_UPLOAD_GUIDE.md
